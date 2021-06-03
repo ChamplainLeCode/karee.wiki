@@ -13,6 +13,16 @@ The Karee source code is managed on GitHub, and there are repositories for each 
     Karee Documentation
     Karee Website
 
+You can also contribute to this project by
+
+* Writing Articles around Karee
+* Making videos / tutorials to help other to learn
+* Suggesting Karee as useful alternative for Flutter development
+* Providing More translation of ReadME and Documentation for unsupported languages
+* Adding the tag **#Karee** on Medium, Twitter, Dev Community, LinkedIn, [Zouktil](https://zouktil.com)
+* Giving Stars on this repo
+* Forking the repo
+
 # Support Questions
 
 Karee's GitHub issue trackers are not intended to provide Karee help or support. Instead, use one of the following channels:
